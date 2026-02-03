@@ -6,8 +6,8 @@ from datetime import datetime, timedelta
 # =============================
 # CONFIG (CHANGE ONLY API KEY)
 # =============================
-API_KEY ="579b464db66ec23bdd000001a02e0a29c30a40395d94c85368c4c716"
-RESOURCE_ID = "35985678-0d79-46b4-9ed6-6f13308a1d24"
+API_KEY =""
+RESOURCE_ID = ""
 
 BASE_URL = f"https://api.data.gov.in/resource/{RESOURCE_ID}"
 
