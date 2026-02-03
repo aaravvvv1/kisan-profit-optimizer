@@ -1,0 +1,28 @@
+# --- Your existing rules ---
+.env
+data/
+__pycache__/
+*.pyc
+
+# --- Recommended additions ---
+
+# Jupyter Notebook checkpoints (Crucial if you use Notebooks)
+.ipynb_checkpoints/
+
+# Virtual Environment (Avoid committing your libraries)
+venv/
+.venv/
+env/
+
+# OS Metadata (Prevents "DS_Store" junk files from Mac users)
+.DS_Store
+Thumbs.db
+
+# IDE Settings (Optional: usually personal preference, not project-wide)
+.vscode/
+.idea/
+
+# Distribution / Build directories
+dist/
+build/
+*.egg-info/
