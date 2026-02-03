@@ -57,8 +57,10 @@ Farmers often sell their produce at the nearest market (Mandi) because they lack
 2.  **Fetch:** The app queries the Govt API for all markets selling that crop today.
 3.  **Filter:** It selects the top 15 highest-paying markets.
 4.  **Route:** It calculates the exact driving distance to each of those 15 markets.
-5.  **Compute:** It applies the formula:
-    $$ \text{Net Profit} = (\text{Price} \times \text{Qty}) - \left( \frac{\text{Distance} \times 2}{\text{Mileage}} \times \text{Fuel Price} \right) $$
+5.  **Compute:** It applies the profit formula:
+    ```
+    Net Profit = (Price × Qty) - [(Distance × 2 / Mileage) × Fuel Price]
+    ```
 6.  **Rank:** Displays the markets ranked by highest actual profit.
 
 ---
